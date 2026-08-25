@@ -1,0 +1,46 @@
+# ---- Build artifacts ----
+build/
+dist/
+*.spec
+build_log.txt
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Runtime data (never commit these) ----
+.resume/
+torrents/
+*.torrent
+*.magnet
+
+# ---- Downloaded content ----
+*.mp4
+*.mkv
+*.avi
+*.ts
+*.mov
+*.wmv
+*.flv
+*.m4v
+*.rmvb
+*.mpg
+*.mpeg
+*.webm
+*.iso
+*.rar
+*.7z
+*.part
+*.!ut
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local build output
+BTDownloader/
